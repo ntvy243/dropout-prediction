@@ -1,0 +1,7 @@
+model,tau,top3,top5,top10,top5_list
+LightGBM,0.8170820574922205,1.0,0.8,0.9,Curricular units 1st sem (approved) (+7); fail_units_1 (+2); Tuition fees up to date (+1); Course; Age at enrollment
+CatBoost,0.860597439544808,1.0,0.8,0.8,Curricular units 1st sem (approved) (+7); fail_units_1 (+2); Tuition fees up to date (+1); Scholarship holder; Course
+XGBoost,0.8809713653898533,1.0,0.8,0.9,Curricular units 1st sem (approved) (+7); fail_units_1 (+2); Tuition fees up to date (+1); Course; Age at enrollment
+ExtraTrees,0.5817923186344239,1.0,0.8,0.7,Curricular units 1st sem (approved) (+7); fail_units_1 (+2); Tuition fees up to date (+1); Scholarship holder; zero_appr_2
+Ensemble (model-agnostic SHAP),1.0,1.0,1.0,1.0,Curricular units 1st sem (approved) (+7); fail_units_1 (+2); Tuition fees up to date (+1); Age at enrollment; Scholarship holder
+Mean rank of four members,0.9271513718374111,,,,
